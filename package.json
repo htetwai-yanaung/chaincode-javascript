@@ -1,0 +1,16 @@
+{
+    "name": "simple-js-chaincode",
+    "version": "1.0.0",
+    "description": "Simple Hyperledger Fabric chaincode in JavaScript",
+    "main": "index.js",
+    "scripts": {
+      "start": "fabric-chaincode-node start"
+    },
+    "engine": {
+      "node": ">=12"
+    },
+    "dependencies": {
+      "fabric-shim": "^2.2.0"
+    }
+  }
+  
